@@ -1,0 +1,18 @@
+# Secrets - never commit
+.env
+
+# Local tooling config
+.claude/
+
+# Browser automation runtime state
+.browser_profiles/
+__pycache__/
+*.pyc
+
+# Unrelated project files that happen to live in this same working directory
+# (not part of LookingGlass_WebScrapping)
+demo_haystack_chroma_azure.py
+chroma_subscriptions/
+matrixx_19_06_2026.csv
+example_claude_context.jpg
+rag_vector_database_mcp_overview.md
